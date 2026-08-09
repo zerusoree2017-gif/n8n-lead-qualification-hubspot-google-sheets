@@ -31,13 +31,13 @@ When this is handled manually, teams can face:
 ❌ Duplicate information
 
 ❌ Inconsistent field formats
----
+
 ❌ Delayed updates
----
+
 ❌ Missed notifications
----
+
 ❌ Difficult API troubleshooting
----
+
 ❌ Disconnected business systems
 
 ### 💡 The Automation Solution
