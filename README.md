@@ -27,9 +27,9 @@ Businesses often need to move information between:
 When this is handled manually, teams can face:
 
 ❌ Repetitive data entry
----
+
 ❌ Duplicate information
----
+
 ❌ Inconsistent field formats
 ---
 ❌ Delayed updates
