@@ -172,7 +172,7 @@ The workflow checks the result and provides visibility when an action succeeds o
 
 **Shows:** A live webhook receiving a new business event, capturing structured lead data, and automatically starting the next workflow step.
 
-![Webhook Lead Capture & Event Trigger](Webhook%20Lead%20Capture%20%26%20Event%20Trigger.png)
+![Webhook Lead Capture & Event Trigger](Webhook%20Lead%20Capture%20%26%20Event%20Trigge.png)
 
 Webhooks are designed to send or receive event data between applications, and Zapier currently supports webhook-triggered workflows using GET, POST, and PUT methods.
 
