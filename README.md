@@ -456,4 +456,4 @@ https://www.linkedin.com/in/zerihun-abera13
 
 **Zerihun Abera**
 
-**AI & Automation Specialist | CRM, API Integrations, SaaS & Data Workflows**
+**AI Automation Specialist | HubSpot CRM, n8n, Make & API Integrations**
