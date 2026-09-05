@@ -254,7 +254,6 @@ GitHub's current REST API guidance recommends authenticated requests, avoiding u
 # 💼 Business Value
 
 This integration approach can help businesses:
-
 * ✅ Reduce manual data transfer
 * ✅ Connect disconnected SaaS applications
 * ✅ Keep CRM and spreadsheet data synchronized
@@ -430,7 +429,6 @@ I can help turn repetitive system-to-system processes into **practical, reliable
 **Zerihun Abera**
 
 ### AI & Automation Specialist
-
 **CRM | API Integrations | SaaS Workflows | Data Automation**
 
 I build practical automation systems that connect **CRM platforms, SaaS applications, APIs, webhooks, AI workflows, and business data** to reduce repetitive work and improve operational efficiency.
