@@ -125,6 +125,19 @@ Feel free to connect and discuss your project.
 
 n8n automation, n8n workflow automation, HubSpot CRM integration, automated lead qualification, lead scoring automation, CRM workflow automation, Google Sheets integration, lead management automation, conditional routing, business process automation, n8n HubSpot integration.
 
+## Upwork Portfolio
+
+Explore my completed Upwork projects and client work:
+
+[View My Completed Upwork Projects](https://www.upwork.com/freelancers/~010472b5935fc59690?p=1952349948856664064)
+
+## Connect With Me
+
+- **Upwork:** [View My Freelancer Profile](https://www.upwork.com/freelancers/~010472b5935fc59690)
+- **LinkedIn:** [Connect With Me](https://www.linkedin.com/in/zerihun-abera13/)
+
+Interested in n8n workflow automation, lead qualification, HubSpot CRM integration, or Google Sheets automation? Let's connect and build smarter business workflows!
+
 ## Project Hashtags
 
 #n8n #HubSpot #CRMAutomation #WorkflowAutomation #LeadQualification #GoogleSheets #NoCodeAutomation #BusinessAutomation
