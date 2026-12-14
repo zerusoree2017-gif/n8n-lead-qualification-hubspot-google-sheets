@@ -63,7 +63,7 @@ The following screenshots show the practical implementation, workflow logic, and
 
 Shows the complete n8n workflow, including lead capture, scoring, conditional routing, and the two destination paths.
 
-[View Completed Workflow Execution](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/cae6bdd7-3eb4-4637-95eb-e6ddddbe05e3)
+![main Completed Projects](main%20Completed%20Projects.jpg)
 
 ### 2. New Lead Registration Form – Contact and Business Requirements
 
