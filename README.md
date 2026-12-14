@@ -75,7 +75,7 @@ Shows the form used to collect new lead contact details and business requirement
 
 Shows the lead-scoring logic and IF condition used to separate qualified leads from nurture leads and route them accordingly.
 
-![Lead Scoring and IF Condition](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/836bacb4-d2f2-4455-b7be-c1e3a0f3a44b)
+![Lead Scoring and IF Condition – Qualified vs Nurture](Lead%20Scoring%20and%20IF%20Condition%20%E2%80%93%20Qualified%20vs%20Nurture.jpg)
 
 ### 4. HubSpot Contact Created and Google Sheets Nurture Records
 
