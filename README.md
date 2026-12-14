@@ -69,7 +69,7 @@ Shows the complete n8n workflow, including lead capture, scoring, conditional ro
 
 Shows the form used to collect new lead contact details and business requirements before processing the information through n8n.
 
-![New Lead Registration Form](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/a8e3ee6a-34ff-44c0-a687-2dbaebf4dcfc)
+![New Lead Registration Form – Contact and Business Requirements](New%20Lead%20Registration%20Form%20%E2%80%93%20Contact%20and%20Business%20Requirements.jpg)
 
 ### 3. Lead Scoring and IF Condition – Qualified vs Nurture
 
