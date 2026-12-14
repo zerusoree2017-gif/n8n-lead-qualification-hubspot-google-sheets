@@ -129,7 +129,7 @@ n8n automation, n8n workflow automation, HubSpot CRM integration, automated lead
 
 Explore my completed Upwork projects and client work:
 
-[View My Completed Upwork Projects](https://www.upwork.com/freelancers/~010472b5935fc59690?p=1952349948856664064)
+https://www.upwork.com/freelancers/~010472b5935fc59690?p=2132172018749759488
 
 ## Connect With Me
 
