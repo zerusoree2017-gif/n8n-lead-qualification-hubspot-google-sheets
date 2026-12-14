@@ -81,7 +81,7 @@ Shows the lead-scoring logic and IF condition used to separate qualified leads f
 
 Shows the integration results: qualified leads in HubSpot CRM and nurture leads recorded in Google Sheets.
 
-![HubSpot and Google Sheets Integration Results](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/98447491-90f3-4252-9f76-243d9c1c6ee2)
+![HubSpot Contact Created and Google Sheets Nurture Records](HubSpot%20Contact%20Created%20and%20Google%20Sheets%20Nurture%20Records.jpg)
 
 ## Tools and Technologies
 
