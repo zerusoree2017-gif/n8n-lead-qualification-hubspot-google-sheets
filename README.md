@@ -1,65 +1,111 @@
+
+
 # n8n Lead Qualification & CRM Routing | HubSpot & Google Sheets
 
-**Automated lead scoring, qualification, and CRM routing using n8n, HubSpot, and Google Sheets.**
+**Automated lead capture, lead scoring, qualification, and CRM routing using n8n, HubSpot, and Google Sheets.**
 
 ## Project Overview
 
-I built and tested an n8n workflow that collects new lead information through a registration form, calculates a lead score, assigns a status, and sends each lead to the right destination.
+I built and tested an n8n workflow that collects new leads through a registration form, evaluates their contact and business requirements, calculates a lead score, and routes each lead based on its qualification status.
 
-- **Qualified leads:** Created or updated as contacts in HubSpot CRM.
-- **Nurture leads:** Added to Google Sheets for tracking and follow-up.
+The workflow has two main paths:
 
-This project demonstrates practical **n8n workflow automation, HubSpot CRM integration, lead qualification, and Google Sheets automation**.
+- **Qualified Leads:** Created or updated as contacts in HubSpot CRM.
+- **Nurture Leads:** Added to Google Sheets for tracking and future follow-up.
+
+This project demonstrates practical **n8n workflow automation, lead scoring, conditional logic, HubSpot CRM integration, and Google Sheets automation**.
 
 ## How the Workflow Works
 
-1. **Capture Leads:** A registration form collects contact and business requirements.
-2. **Calculate Lead Score:** n8n evaluates the submitted information and calculates a score.
-3. **Assign Lead Status:** The workflow identifies each lead as Qualified or Nurture.
-4. **Route Leads:** An IF condition checks the lead status.
-5. **Update HubSpot:** Qualified leads are created or updated in HubSpot CRM.
-6. **Track Nurture Leads:** Nurture leads are added to Google Sheets.
+### 1. New Lead Registration Form
 
-## Test Results
+A registration form collects contact information and business requirements from potential customers. This information provides the data needed for lead evaluation.
+
+### 2. Lead Scoring and Qualification
+
+The n8n workflow evaluates the submitted information and calculates a lead score. This helps determine whether a lead meets the qualification criteria.
+
+### 3. Conditional Routing with IF Logic
+
+An IF condition checks the lead score and qualification status, then directs the lead to the correct workflow path:
+
+- **Qualified:** Continue to HubSpot CRM.
+- **Nurture:** Continue to Google Sheets.
+
+### 4. HubSpot CRM Contact Creation
+
+Qualified leads are created or updated as contacts in HubSpot, helping keep potential customers organized in the CRM.
+
+### 5. Google Sheets Nurture Tracking
+
+Leads that do not meet the qualification criteria are recorded in Google Sheets for future review and follow-up.
+
+### 6. Workflow Execution and Testing
+
+The complete n8n workflow was executed and tested using sample lead information to verify both routing paths and their integration results.
+
+## Workflow Test Results
 
 Both workflow paths were tested successfully using sample lead data.
 
-| Test Example | Lead Score | Result |
-|---|---:|---|
-| Qualified lead | 100 | Routed to HubSpot |
-| Nurture lead | 20 | Added to Google Sheets |
+| Test Example | Lead Score | Qualification | Workflow Result |
+|---|---:|---|---|
+| Qualified lead | 100 | Qualified | Contact created in HubSpot |
+| Nurture lead | 20 | Nurture | Record added to Google Sheets |
 
-These tests demonstrate that the workflow can separate leads and route them to the correct destination.
+These tests demonstrate that the workflow can evaluate leads and send them to the appropriate destination based on the configured conditions.
 
-## Project Evidence
+## Project Evidence – Screenshots
 
-The following screenshots show the actual workflow, registration form, lead-scoring logic, and integration results.
+The following screenshots show the practical implementation, workflow logic, and integration results.
 
-1. **Completed n8n Workflow Execution – Lead Qualification & CRM Routing**  
-   [View Workflow Evidence](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/cae6bdd7-3eb4-4637-95eb-e6ddddbe05e3)
+### 1. Completed n8n Workflow Execution – Lead Qualification & CRM Routing
 
-2. **New Lead Registration Form – Contact and Business Requirements**  
-   [View Registration Form](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/a8e3ee6a-34ff-44c0-a687-2dbaebf4dcfc)
+Shows the complete n8n workflow, including lead capture, scoring, conditional routing, and the two destination paths.
 
-3. **Lead Scoring and IF Condition – Qualified vs Nurture**  
-   [View Lead Scoring Evidence](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/836bacb4-d2f2-4455-b7be-c1e3a0f3a44b)
+[View Completed Workflow Execution](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/cae6bdd7-3eb4-4637-95eb-e6ddddbe05e3)
 
-4. **HubSpot Contact Created and Google Sheets Nurture Records**  
-   [View Integration Results](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/98447491-90f3-4252-9f76-243d9c1c6ee2)
+### 2. New Lead Registration Form – Contact and Business Requirements
 
-## Tools and Skills
+Shows the form used to collect new lead contact details and business requirements before processing the information through n8n.
 
-- **Automation:** n8n
-- **CRM:** HubSpot
-- **Lead Management:** Lead scoring, lead qualification, and conditional routing
-- **Data Tracking:** Google Sheets
-- **Integration:** CRM workflow automation and data transfer
+![New Lead Registration Form](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/a8e3ee6a-34ff-44c0-a687-2dbaebf4dcfc)
+
+### 3. Lead Scoring and IF Condition – Qualified vs Nurture
+
+Shows the lead-scoring logic and IF condition used to separate qualified leads from nurture leads and route them accordingly.
+
+![Lead Scoring and IF Condition](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/836bacb4-d2f2-4455-b7be-c1e3a0f3a44b)
+
+### 4. HubSpot Contact Created and Google Sheets Nurture Records
+
+Shows the integration results: qualified leads in HubSpot CRM and nurture leads recorded in Google Sheets.
+
+![HubSpot and Google Sheets Integration Results](https://www.upwork.com/att/download/portfolio/persons/uid/1736716069506142208/profile/projects/files/98447491-90f3-4252-9f76-243d9c1c6ee2)
+
+## Tools and Technologies
+
+- **Workflow Automation:** n8n
+- **CRM Platform:** HubSpot
+- **Lead Capture:** Registration form
+- **Lead Qualification:** Lead scoring and IF conditions
+- **Data Management:** Google Sheets
+- **Integration:** CRM contact creation and automated data routing
 
 ## Business Value
 
-This workflow demonstrates how businesses can organize incoming leads, identify qualified prospects, keep nurture leads in a tracking sheet, and reduce manual lead sorting.
+This automation provides a more organized way to manage incoming leads.
 
-It can serve as a starting point for businesses that need a more organized lead management process.
+It helps businesses:
+
+- Collect lead information through a structured form.
+- Identify qualified prospects using lead-scoring rules.
+- Separate qualified and nurture leads automatically.
+- Keep qualified contacts organized in HubSpot CRM.
+- Track nurture leads in Google Sheets.
+- Reduce manual lead sorting and repetitive data entry.
+
+The workflow can also serve as a starting point for more advanced CRM and sales automation systems.
 
 ## About This Project
 
@@ -67,18 +113,19 @@ It can serve as a starting point for businesses that need a more organized lead 
 **Project:** n8n Lead Qualification & CRM Routing with HubSpot and Google Sheets  
 **Published on Upwork:** December 13, 2026
 
-This is a tested portfolio demonstration using sample data, not a claim of a live production deployment.
+**Project Note:** This is a tested portfolio demonstration using sample data, not a claim of a live production deployment.
 
 ## Let's Connect
 
-Need help with n8n workflow automation, HubSpot CRM integration, lead qualification, or Google Sheets automation?
+Need help with n8n workflow automation, HubSpot CRM integration, automated lead qualification, or Google Sheets workflows?
 
 Feel free to connect and discuss your project.
 
-## Keywords
+## SEO Keywords
 
-n8n automation, n8n workflow automation, HubSpot CRM integration, lead qualification automation, lead scoring workflow, CRM automation, Google Sheets automation, lead management, conditional routing, business process automation.
+n8n automation, n8n workflow automation, HubSpot CRM integration, automated lead qualification, lead scoring automation, CRM workflow automation, Google Sheets integration, lead management automation, conditional routing, business process automation, n8n HubSpot integration.
 
 ## Project Hashtags
 
 #n8n #HubSpot #CRMAutomation #WorkflowAutomation #LeadQualification #GoogleSheets #NoCodeAutomation #BusinessAutomation
+
